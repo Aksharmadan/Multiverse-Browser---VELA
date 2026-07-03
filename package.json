@@ -36,6 +36,7 @@
     "@types/three": "^0.170.0",
     "@vitejs/plugin-react": "^4.3.4",
     "electron": "^33.2.1",
+    "electron-builder": "^26.15.3",
     "electron-vite": "^2.3.0",
     "playwright-core": "^1.61.1",
     "tailwindcss": "^4.0.0",
